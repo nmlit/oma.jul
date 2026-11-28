@@ -8,7 +8,7 @@ set -euo pipefail
 URL="${OMA_JUL_URL:-https://fm05-ice.stream.khz.se/fm05_mp3}"
 UNIT="oma-jul"
 # Andra oma-radioplugin som stoppas när den här startar (bara en ström åt gången).
-SIBLINGS=(oma-metal oma-synth oma-trance)
+SIBLINGS=(oma-metal oma-synth oma-vibez)
 STATE_DIR="${XDG_STATE_HOME:-$HOME/.local/state}/oma.jul"
 PID_FILE="$STATE_DIR/pid"
 NOW_FILE="$STATE_DIR/nowplaying"
