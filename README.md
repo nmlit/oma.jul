@@ -104,3 +104,9 @@ python3 tools/make-icons.py gran.png
 ## Licens
 
 MIT – se [LICENSE](LICENSE). Copyright (c) 2026 nmlit.
+
+## oma.trance (1.1.0)
+
+Från version 1.1.0 stoppas även [oma.trance](https://github.com/nmlit/oma.trance)
+(`oma-trance.service`) när oma.jul startar, och tvärtom. Bara en av oma.metal,
+oma.synth, oma.jul och oma.trance spelar alltså åt gången.
