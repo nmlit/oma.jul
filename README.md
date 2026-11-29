@@ -48,13 +48,6 @@ barnprocess till omarchy-shell:
 Pluginet skriver aldrig i sin egen mapp. Spelarens PID sparas i
 `~/.local/state/oma.jul/pid` medan strömmen spelar och tas bort vid stopp.
 
-## Bara en ström åt gången
-
-När oma.jul startar stoppas [oma.metal](https://github.com/nmlit/oma.metal)
-(`oma-metal.service`) och [oma.synth](https://github.com/nmlit/oma.synth)
-(`oma-synth.service`) om de spelar, och tvärtom (oma.metal 1.3.0 och oma.synth 1.1.0
-eller senare). Den stoppade widgetens ikon blir vit inom några sekunder.
-
 ## Låt och artist i tooltip
 
 Håll muspekaren över ikonen medan strömmen spelar så visas låten som
@@ -105,8 +98,9 @@ python3 tools/make-icons.py gran.png
 
 MIT – se [LICENSE](LICENSE). Copyright (c) 2026 nmlit.
 
-## oma.vibez (1.1.1)
+## Fristående (1.2.0)
 
-Från version 1.1.1 stoppas även [oma.vibez](https://github.com/nmlit/oma.vibez)
-(`oma-vibez.service`) när oma.jul startar, och tvärtom. Bara en av oma.metal,
-oma.synth, oma.jul och oma.vibez spelar alltså åt gången.
+Från version 1.2.0 styr oma.jul bara sin egen ström (`oma-jul.service`) och känner
+inte till några andra radioplugin. Att starta oma.jul stoppar ingen annan kanal, så
+flera kan spela samtidigt – stäng av den som spelar innan du startar en annan.
+Nya radioplugin kräver därför aldrig någon uppdatering av oma.jul.
