@@ -108,10 +108,10 @@ Nya radioplugin kräver därför aldrig någon uppdatering av oma.jul.
 
 ## 1.2.1: https först, automatisk reserv på http
 
-Strömmen spelas som förut över https (\`https://fm05-ice.stream.khz.se/fm05_mp3\`).
+Strömmen spelas som förut över https (`https://fm05-ice.stream.khz.se/fm05_mp3`).
 Om spelaren misslyckas direkt vid start (till exempel för att khz.se visar ett
-utgånget TLS-certifikat) provar skriptet automatiskt samma ström över \`http://\`,
+utgånget TLS-certifikat) provar skriptet automatiskt samma ström över `http://`,
 en enda gång och utan att stänga av certifikatkontrollen. Stopp fungerar likadant i
-båda lägena. Miljövariabler: \`OMA_JUL_URL\` (ström), \`OMA_JUL_FALLBACK_URL\`
-(reserv-URL, tom sträng stänger av reserven) och \`OMA_JUL_FALLBACK_WITHIN\`
+båda lägena. Miljövariabler: `OMA_JUL_URL` (ström), `OMA_JUL_FALLBACK_URL`
+(reserv-URL, tom sträng stänger av reserven) och `OMA_JUL_FALLBACK_WITHIN`
 (sekunder, standard 20).
