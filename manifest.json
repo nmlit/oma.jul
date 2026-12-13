@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "id": "oma.jul",
   "name": "Jul",
-  "version": "1.2.0",
+  "version": "1.2.1",
   "author": "nmlit",
   "license": "MIT",
   "description": "Spela Julkanalen (khz.se) med ett klick i Omarchy-baren.",
